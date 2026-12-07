@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" width="390" height="200" fill="none">
+<style>
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.disc{transform-origin:88px 100px;animation:spin 10s linear infinite}
+</style>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0b1020"/>
+<stop offset="100%" stop-color="#1a2748"/>
+</linearGradient>
+<linearGradient id="holo" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e2e8f0"/>
+<stop offset="24%" stop-color="#67e8f9"/>
+<stop offset="50%" stop-color="#f9a8d4"/>
+<stop offset="74%" stop-color="#fde68a"/>
+<stop offset="100%" stop-color="#cbd5e1"/>
+</linearGradient>
+<linearGradient id="sh" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="50%" stop-color="#ffffff" stop-opacity="0.5"/>
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="cc"><circle cx="88" cy="100" r="62"/></clipPath>
+</defs>
+
+<rect x="0.5" y="0.5" width="389" height="199" rx="14" fill="url(#bg)" stroke="#334155"/>
+<rect x="0.5" y="0.5" width="16" height="199" rx="6" fill="#334155" opacity="0.45"/>
+<g class="disc">
+<circle cx="88" cy="100" r="62" fill="url(#holo)"/>
+<g clip-path="url(#cc)">
+<polygon points="88,100 18,40 58,28" fill="url(#sh)"/>
+<polygon points="88,100 158,160 118,172" fill="url(#sh)"/>
+<circle cx="88" cy="100" r="48" stroke="#ffffff" stroke-opacity="0.32" fill="none"/>
+<circle cx="88" cy="100" r="34" stroke="#ffffff" stroke-opacity="0.22" fill="none"/>
+</g>
+<circle cx="88" cy="100" r="62" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2"/>
+<circle cx="88" cy="100" r="20" fill="#121c36" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2"/>
+<circle cx="88" cy="100" r="10" fill="#0b1020" stroke="#334155" stroke-width="1.5"/>
+</g>
+<text x="170" y="76" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700">Side A · Original Demo</text>
+<text x="170" y="104" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700">Midnight Echoes</text>
+<text x="170" y="126" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">Synth Horizon</text>
+<rect x="170" y="146" width="194" height="4" rx="2" fill="#334155"/>
+<rect x="170" y="146" width="116" height="4" rx="2" fill="#38bdf8"/>
+</svg>

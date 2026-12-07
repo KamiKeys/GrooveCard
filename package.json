@@ -1,0 +1,21 @@
+{
+  "name": "groove-card",
+  "version": "1.0.0",
+  "description": "Animated SVG + CSS music player cards with vinyl, cassette, holographic CD, and compact styles",
+  "type": "module",
+  "scripts": {
+    "build": "node src/generate.mjs",
+    "render": "node src/render.mjs"
+  },
+  "keywords": [
+    "svg",
+    "css-animation",
+    "music",
+    "vinyl",
+    "cassette",
+    "github-profile",
+    "readme"
+  ],
+  "author": "Javier Amado",
+  "license": "MIT"
+}

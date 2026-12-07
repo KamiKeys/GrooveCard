@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 94" width="440" height="94" fill="none">
+<style>
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes eq1{0%,100%{transform:scaleY(0.22)}50%{transform:scaleY(1)}}
+@keyframes eq2{0%,100%{transform:scaleY(0.32)}50%{transform:scaleY(0.95)}}
+@keyframes eq3{0%,100%{transform:scaleY(0.18)}50%{transform:scaleY(1)}}
+.disc{transform-origin:47px 47px;animation:spin 14s linear infinite}
+.b1{transform-origin:356px 60px;animation:eq1 0.85s ease-in-out infinite}
+.b2{transform-origin:364px 60px;animation:eq2 0.62s ease-in-out infinite 0.12s}
+.b3{transform-origin:372px 60px;animation:eq3 0.92s ease-in-out infinite 0.25s}
+.b4{transform-origin:380px 60px;animation:eq2 0.70s ease-in-out infinite 0.08s}
+.b5{transform-origin:388px 60px;animation:eq1 0.88s ease-in-out infinite 0.20s}
+.b6{transform-origin:396px 60px;animation:eq2 0.66s ease-in-out infinite 0.15s}
+.b7{transform-origin:404px 60px;animation:eq1 0.80s ease-in-out infinite 0.05s}
+</style>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0d1117"/>
+<stop offset="100%" stop-color="#17242a"/>
+</linearGradient>
+<linearGradient id="cov" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#065f46"/>
+<stop offset="100%" stop-color="#34d399"/>
+</linearGradient>
+<clipPath id="mc"><circle cx="47" cy="47" r="28"/></clipPath>
+</defs>
+
+<rect x="0.5" y="0.5" width="439" height="93" rx="14" fill="url(#bg)" stroke="#30363d"/>
+<g class="disc">
+<circle cx="47" cy="47" r="29" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#mc)">
+<rect x="19" y="19" width="56" height="56" fill="url(#cov)"/>
+<path d="M18 56 Q38 40 52 50 T78 46 L78 78 L18 78 Z" fill="#0f172a" opacity="0.8"/>
+</g>
+<circle cx="47" cy="47" r="6" fill="#0d1117" stroke="#94a3b8" stroke-width="1"/>
+</g>
+<text x="92" y="42" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700">Midnight Echoes</text>
+<text x="92" y="62" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Synth Horizon · Side A · Original Demo</text>
+<rect class="b1" x="354" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b2" x="362" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b3" x="370" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b4" x="378" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b5" x="386" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b6" x="394" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect class="b7" x="402" y="34" width="4" height="26" rx="2" fill="#1DB954"/>
+<rect x="20" y="83" width="400" height="3" rx="1.5" fill="#334155"/>
+<rect x="20" y="83" width="240" height="3" rx="1.5" fill="#1DB954"/>
+</svg>

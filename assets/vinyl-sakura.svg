@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" width="390" height="200" fill="none">
+<style>
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes eq1{0%,100%{transform:scaleY(0.22)}50%{transform:scaleY(1)}}
+@keyframes eq2{0%,100%{transform:scaleY(0.32)}50%{transform:scaleY(0.95)}}
+@keyframes eq3{0%,100%{transform:scaleY(0.18)}50%{transform:scaleY(1)}}
+.disc{transform-origin:84px 86px;animation:spin 14s linear infinite}
+.b1{transform-origin:332px 146px;animation:eq1 0.85s ease-in-out infinite}
+.b2{transform-origin:340px 146px;animation:eq2 0.62s ease-in-out infinite 0.12s}
+.b3{transform-origin:348px 146px;animation:eq3 0.92s ease-in-out infinite 0.25s}
+.b4{transform-origin:356px 146px;animation:eq2 0.70s ease-in-out infinite 0.08s}
+.b5{transform-origin:364px 146px;animation:eq1 0.88s ease-in-out infinite 0.20s}
+</style>
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#130e19"/>
+<stop offset="55%" stop-color="#22152b"/>
+<stop offset="100%" stop-color="#2c1934"/>
+</linearGradient>
+<linearGradient id="cov" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#be185d"/>
+<stop offset="100%" stop-color="#1e1026"/>
+</linearGradient>
+<clipPath id="dc"><circle cx="84" cy="86" r="56"/></clipPath>
+</defs>
+
+<rect x="0.5" y="0.5" width="389" height="199" rx="14" fill="url(#bg)" stroke="#4c2c52"/>
+<g class="disc">
+<circle cx="84" cy="86" r="58" fill="#0d1117" stroke="#4c2c52" stroke-width="1.2"/>
+<g clip-path="url(#dc)">
+<rect x="28" y="30" width="112" height="112" fill="url(#cov)"/>
+<circle cx="102" cy="64" r="18" fill="#fbcfe8" opacity="0.65"/>
+<path d="M24 106 Q62 72 94 94 T144 86 L144 146 L24 146 Z" fill="#1e1026" opacity="0.85"/>
+<circle cx="84" cy="86" r="46" stroke="#ffffff" stroke-opacity="0.14" fill="none"/>
+<circle cx="84" cy="86" r="34" stroke="#ffffff" stroke-opacity="0.12" fill="none"/>
+</g>
+<circle cx="84" cy="86" r="56" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+<circle cx="84" cy="86" r="12" fill="#130e19" stroke="#c084fc" stroke-width="1.4"/>
+<circle cx="84" cy="86" r="3.5" fill="#fdf2f8"/>
+</g>
+<text x="164" y="72" fill="#fdf2f8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Midnight Echoes</text>
+<text x="164" y="96" fill="#fbcfe8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="500">Synth Horizon</text>
+<text x="164" y="116" fill="#c084fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">Side A · Original Demo</text>
+<rect x="26" y="168" width="338" height="4" rx="2" fill="#4c2c52"/>
+<rect x="26" y="168" width="203" height="4" rx="2" fill="#f472b6"/>
+<rect class="b1" x="330" y="124" width="4.5" height="22" rx="2" fill="#f472b6"/>
+<rect class="b2" x="338" y="124" width="4.5" height="22" rx="2" fill="#f472b6"/>
+<rect class="b3" x="346" y="124" width="4.5" height="22" rx="2" fill="#f472b6"/>
+<rect class="b4" x="354" y="124" width="4.5" height="22" rx="2" fill="#f472b6"/>
+<rect class="b5" x="362" y="124" width="4.5" height="22" rx="2" fill="#f472b6"/>
+</svg>
